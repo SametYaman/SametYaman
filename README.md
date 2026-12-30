@@ -2,26 +2,26 @@
 
 # Hey, I'm Samet 👋
 
-**R&D Engineer · Senior Software Developer**
+**💻 R&D Engineer · Senior Software Developer**
 
 Software engineer with 9+ years of experience building applications, integrating systems, and solving engineering problems.
 
-Currently working on aviation technology, self-service kiosks, and Python-based solutions.
+Currently working on aviation technology, self-service kiosks, and Python-based solutions. ✈️
 
-### What I Do
+### 🛠️ What I Do
 
 - Software Engineering & System Architecture
-- AI-Assisted Development & Automation
-- Self-Hosting, Linux & Infrastructure
-- API & Hardware Integrations
+- AI-Assisted Development & Automation 🤖
+- Self-Hosting, Linux & Infrastructure 🖥️
+- API & Hardware Integrations 🔌
 
-Outside of work, I enjoy experimenting with AI, self-hosted systems, and hardware projects — turning ideas into practical solutions.
+Outside of work, I enjoy experimenting with AI, self-hosted systems, and hardware projects. I'm also passionate about camping 🏕️ and amateur radio 📡.
 
-### Tech Stack
+### 💻 Tech Stack
 
 [![Tech Stack](https://skillicons.dev/icons?i=ts,js,python,php,nodejs,react,nextjs,vue,docker,postgres,mysql,mongodb,git,linux&theme=dark)](https://skillicons.dev)
 
-### Connect
+### 🌐 Connect
 
 [Website](https://sametyaman.com.tr) · [LinkedIn](https://linkedin.com/in/sametyaman) · [Drupal.org](https://www.drupal.org/u/sametyaman) · [Email](mailto:sametyman@gmail.com)
 
